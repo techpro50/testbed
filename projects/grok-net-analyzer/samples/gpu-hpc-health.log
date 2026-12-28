@@ -1,0 +1,20 @@
+2026-12-27T14:02:11Z gpu-node-07 slurmd: launch task 441902.0 uid 2104
+2026-12-27T14:11:48Z gpu-node-07 nvidia-smi: GPU 3 temperature 78C fan 62% power 312W
+2026-12-27T14:18:03Z gpu-node-07 nvidia-smi: GPU 3 temperature 86C (threshold 85C) THERMAL WARNING
+2026-12-27T14:18:09Z gpu-node-07 kernel: nvidia 0000:81:00.0: GPU 3 thermal throttle engaged, clocks reduced
+2026-12-27T14:18:14Z gpu-node-07 nvidia-smi: GPU 3 temperature 89C THERMAL_THROTTLE
+2026-12-27T14:19:02Z gpu-node-07 kernel: NVRM: Xid 48 0000:81:00.0 DBE ECC error
+2026-12-27T14:19:02Z gpu-node-07 ECC: uncorrectable error GPU 3 DRAM partition 1
+2026-12-27T14:19:03Z gpu-node-07 nvidia-smi: GPU 3 ECC uncorrectable errors: 2
+2026-12-27T14:19:10Z gpu-node-07 slurmd: error: *** STEP 441902.0 ON gpu-node-07 CANCELLED AT 2026-12-27T14:19:10 DUE TO NODE FAILURE ***
+2026-12-27T14:19:11Z gpu-node-07 slurm: node gpu-node-07 state=DRAIN reason=GPU ECC uncorrectable
+2026-12-27T14:19:40Z gpu-node-04 nvidia-smi: GPU 0 temperature 71C fan 48% power 288W
+2026-12-27T14:20:05Z gpu-node-07 ib-health: mlx5_0 port 1 state DOWN phys_state DISABLED
+2026-12-27T14:20:06Z gpu-node-07 ib-health: mlx5_0 port 1 state ACTIVE phys_state LINK UP
+2026-12-27T14:20:08Z gpu-node-07 ib-health: mlx5_0 port 1 state DOWN phys_state DISABLED
+2026-12-27T14:21:22Z login-01 sshd: Accepted publickey for hpcops from 10.8.0.22 port 44110 ssh2
+2026-12-27T14:22:00Z gpu-node-07 ipmi: inlet temp 34C outlet temp 51C PSU 2 AC lost
+2026-12-27T14:22:01Z gpu-node-07 ipmi: PSU 2 failure asserted
+2026-12-27T14:23:18Z gpu-node-07 kernel: nvidia 0000:81:00.0: GPU 3 fallen off the bus
+2026-12-27T14:23:19Z gpu-node-07 slurmd: error: Node gpu-node-07 not responding, setting DOWN
+2026-12-27T14:24:02Z gpu-node-12 nvidia-smi: GPU 1 temperature 69C fan 44% power 275W
