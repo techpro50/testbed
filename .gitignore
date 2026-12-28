@@ -35,3 +35,7 @@ Thumbs.db
 # Local logs (keep analyzer sample logs)
 *.log
 !projects/grok-net-analyzer/samples/*.log
+
+# Local Ollama RAG index
+.ollama-rag-index.json
+projects/ollama-local-llm/.ollama-rag-index.json
