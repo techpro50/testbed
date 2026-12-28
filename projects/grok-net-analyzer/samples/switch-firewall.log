@@ -1,0 +1,20 @@
+2026-12-27T09:14:02Z fw-edge-a %ASA-6-302013: Built inbound TCP connection 918221 for outside:203.0.113.40/443 to inside:10.20.30.15/51514
+2026-12-27T09:14:08Z fw-edge-a %ASA-4-106023: Deny tcp src outside:198.51.100.77/49812 dst inside:10.20.30.15/22 by access-group "OUTSIDE-IN"
+2026-12-27T09:14:09Z fw-edge-a %ASA-4-106023: Deny tcp src outside:198.51.100.77/49813 dst inside:10.20.30.15/22 by access-group "OUTSIDE-IN"
+2026-12-27T09:18:41Z sw-leaf-03 %LINK-3-UPDOWN: Interface Ethernet1/17, changed state to down
+2026-12-27T09:18:41Z sw-leaf-03 %ETHPORT-5-IF_DOWN_LINK_FAILURE: Interface Ethernet1/17 is down (Link failure)
+2026-12-27T09:18:44Z sw-leaf-03 %LINK-3-UPDOWN: Interface Ethernet1/17, changed state to up
+2026-12-27T09:18:51Z sw-leaf-03 %LINK-3-UPDOWN: Interface Ethernet1/17, changed state to down
+2026-12-27T09:18:52Z sw-leaf-03 %ETHPORT-5-IF_DOWN_LINK_FAILURE: Interface Ethernet1/17 is down (Link failure)
+2026-12-27T09:19:10Z sw-leaf-03 %LINK-3-UPDOWN: Interface Ethernet1/17, changed state to up
+2026-12-27T09:19:12Z sw-leaf-03 %STP-2-BLOCK_BPDU: Received BPDU on port Ethernet1/17 with BPDU Guard enabled. Disabling port.
+2026-12-27T09:19:12Z sw-leaf-03 %ETHPORT-5-IF_DOWN_ERROR_DISABLED: Interface Ethernet1/17 is down (Error disabled. Reason:BPDUGuard)
+2026-12-27T09:21:03Z fw-edge-a %ASA-3-313001: Denied ICMP type=8, from 203.0.113.9 on interface outside
+2026-12-27T09:22:17Z fw-edge-a %ASA-4-106023: Deny tcp src outside:203.0.113.201/55100 dst dmz:10.20.40.8/3389 by access-group "OUTSIDE-IN"
+2026-12-27T09:24:55Z sw-spine-01 %BGP-5-ADJCHANGE: neighbor 10.255.0.12 Down BGP Notification received
+2026-12-27T09:24:55Z sw-spine-01 %BGP-3-NOTIFICATION: received from neighbor 10.255.0.12 4/0 (hold time expired) 0 bytes
+2026-12-27T09:25:40Z sw-spine-01 %BGP-5-ADJCHANGE: neighbor 10.255.0.12 Up
+2026-12-27T09:26:02Z sw-leaf-03 %ETHPORT-5-IF_ADMIN_UP: Interface Ethernet1/17 is admin up
+2026-12-27T09:26:18Z sw-leaf-03 %LINK-3-UPDOWN: Interface Ethernet1/17, changed state to up
+2026-12-27T09:30:00Z fw-edge-a %ASA-6-305011: Built dynamic TCP translation from inside:10.20.30.15/51514 to outside:198.51.100.10/40122
+2026-12-27T09:31:44Z fw-edge-a %ASA-2-106001: Inbound TCP connection denied from 198.51.100.90/44112 to 10.20.30.8/445 flags SYN on interface outside
